@@ -36,7 +36,9 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at [@P4suta](https://github.com/P4suta), the project maintainer, privately (please do not open a public issue). All complaints will be reviewed and investigated promptly and fairly.
+Report abuse, harassment, or other unacceptable behavior privately to the project maintainer, [@34dipity](https://github.com/34dipity).
+Do not open a public issue.
+The maintainer will review and investigate each complaint promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 
