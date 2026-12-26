@@ -1052,6 +1052,16 @@ LicenseInfoInFile: MIT
     }
 
     #[test]
+    fn installer_downloads_come_from_the_workspace_repository() {
+        let repository = env!("CARGO_PKG_REPOSITORY");
+        assert_eq!(repository, "https://github.com/34dipity/linerule-rs");
+        let package = include_str!("../../packaging/package.ps1");
+        let expected = format!(r#"[string]$BaseUri = "{repository}/releases/latest/download","#);
+        assert!(package.lines().any(|line| line.trim() == expected));
+        assert!(package.contains(r#"Replace("@BASE_URI@", $BaseUri.TrimEnd("/"))"#));
+    }
+
+    #[test]
     fn stable_and_nightly_use_distinct_package_identities() {
         let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("..");
         check_package_channel_contract(&root).expect("separate Stable and Nightly identities");

@@ -37,7 +37,7 @@ param(
 
     [string]$OutputDirectory = "dist",
 
-    [string]$BaseUri = "https://github.com/P4suta/linerule-rs/releases/latest/download",
+    [string]$BaseUri = "https://github.com/34dipity/linerule-rs/releases/latest/download",
 
     [switch]$SkipAppInstaller
 )
