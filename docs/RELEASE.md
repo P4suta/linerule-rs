@@ -56,7 +56,7 @@ throwaway immutable tags.
 Get-AuthenticodeSignature .\linerule.exe
 Get-AuthenticodeSignature .\linerule.msixbundle
 Get-FileHash -Algorithm SHA256 .\linerule.msixbundle
-mise exec aqua:cli/cli -- gh attestation verify .\linerule.msixbundle --repo P4suta/linerule-rs
+mise exec aqua:cli/cli -- gh attestation verify .\linerule.msixbundle --repo 34dipity/linerule-rs
 ```
 
 Both signature statuses must be `Valid`, checksums must match

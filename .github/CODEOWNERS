@@ -1,11 +1,11 @@
 # Default owner for everything.
-* @P4suta
+* @34dipity
 
 # Architecture-affecting files require extra scrutiny.
-/Cargo.toml @P4suta
-/Cargo.lock @P4suta
-/rust-toolchain.toml @P4suta
-/.cargo/ @P4suta
-/.github/ @P4suta
-/docs/adr/ @P4suta
-/xtask/ @P4suta
+/Cargo.toml @34dipity
+/Cargo.lock @34dipity
+/rust-toolchain.toml @34dipity
+/.cargo/ @34dipity
+/.github/ @34dipity
+/docs/adr/ @34dipity
+/xtask/ @34dipity
