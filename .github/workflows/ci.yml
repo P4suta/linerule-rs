@@ -26,6 +26,7 @@ concurrency:
 
 env:
   CARGO_TERM_COLOR: always
+  MISE_AUTO_INSTALL: "false"
   RUST_BACKTRACE: short
 
 jobs:
