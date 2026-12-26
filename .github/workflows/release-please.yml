@@ -155,7 +155,8 @@ jobs:
           done
           VERSION=$(mise exec jq -- jq -r '."."' .release-please-manifest.json)
           TAG="v${VERSION}"
-          if git ls-remote --tags origin "${TAG}" | grep -q "refs/tags/${TAG}$"; then
+          remote_tag=$(git ls-remote --refs origin "refs/tags/${TAG}")
+          if [[ -n "$remote_tag" ]]; then
             echo "tag ${TAG} already exists on origin, nothing to push"
             exit 0
           fi
